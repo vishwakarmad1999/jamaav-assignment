@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Products</title>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody id="products"></tbody>
+    </table>
+    <div id="pagination">
+        <button id="prev">Prev</button>
+        <span id="currentpage">1</span> / <span id="totalpages">n</span>
+        <button id="next">Next</button>
+    </div>
+    <div>
+        Sort By:
+        <select id="sortby">
+            <option value="price">Price</option>
+            <option value="name">Name</option>
+        </select>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>

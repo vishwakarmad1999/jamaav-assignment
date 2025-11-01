@@ -1,0 +1,15 @@
+table thead th, table tbody td {
+    text-align: left;
+}
+
+td, th {
+    padding: 10px;
+}
+
+#pagination {
+    padding: 10px;
+}
+
+#sortby {
+    margin: 10px;
+}
